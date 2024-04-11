@@ -1,4 +1,4 @@
-## 1. obsidian 실행
+## 1. obsidian 
 1. `/today` 위치에서 새 노트 생성 후 게시글 제목 입력
 2. 템플릿 `블로그_템플릿_github_pages` 삽입  
 &nbsp;- 템플릿 삽입 단축키 : `ctrl + shift + t`  
