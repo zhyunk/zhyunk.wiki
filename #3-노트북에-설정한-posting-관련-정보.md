@@ -7,6 +7,9 @@
 <br>
 
 ## 2. 파일 작성 후 
+> [!CAUTION] 
+> Obsidian에 O2 플러그인 설치 해야됨  
+
 1. `ctrl + space` : O2 플러그인 사용을 위해 ctrl + space 입력 - 이미지 주소 정리해줌
 2. `ctrl + alt + enter` : commit
 3. `ctrl + shift + enter` : push
