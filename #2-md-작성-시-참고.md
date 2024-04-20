@@ -17,3 +17,6 @@
 
 <br>
 
+## keyboard 태그 사용: \<kbd>\</kbd> 
+
+어떤 경우에는 <kbd>\<kbd>keyboard\</kbd></kbd> 태그를 사용하면 `백쿼트`를 사용하는것 보다 가독성이 좋아질 수 있다 
